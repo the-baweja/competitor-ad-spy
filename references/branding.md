@@ -44,7 +44,8 @@ BAWEJA MEDIA    [tab]    [Document Title]
 5. Description + metadata
 
 ### Closing / CTA
-Green button linking to: \`https://webinar.sannidhyabaweja.com/vsl-lp-ind\`
+Green button linking to: \`https://discovery.sannidhyabaweja.com/?ad_source=skill-competitor-ad-spy\`
+Button text is always "Book a Discovery Call →", with the heading "Want Baweja Media to work on your ads with you?" above it. Never mention an audit, anything free, or a strategy call in the CTA.
 
 ## Design Principles
 
