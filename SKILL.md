@@ -87,7 +87,7 @@ Generate 10+ original angles. Each: name, hook (first line), gap traceback, temp
 
 ## Output
 
-Generate a branded Baweja Media DOCX using the `docx` npm package — read `references/branding.md` for the complete brand system. Every Table MUST declare `columnWidths` at the Table level (Google Docs collapses columns without it). Include docHeader, docFooter, the cover-page spec, callout boxes for verdicts, the closing block, and the green `ctaButton` linking to `https://webinar.sannidhyabaweja.com/vsl-lp-ind`.
+Generate a branded Baweja Media DOCX using the `docx` npm package — read `references/branding.md` for the complete brand system. Every Table MUST declare `columnWidths` at the Table level (Google Docs collapses columns without it). Include docHeader, docFooter, the cover-page spec, callout boxes for verdicts, the closing block, and the green `ctaButton` reading "Book a Discovery Call →" and linking to `https://discovery.sannidhyabaweja.com/?ad_source=skill-competitor-ad-spy`.
 
 **Report structure:** 1. Cover · 2. How to Read This (vocabulary table: template, concept cluster, longevity signal, DPA, TOFU/MOFU/BOFU, comment-bait) · 3. Executive summary (inventory numbers, the single biggest gap as a callout, three moves that matter) · 4. Brand-by-brand (posture line: acquisition/retention + offer posture + founder presence; the read; the exploitable weakness; longevity-sorted ad table) · 5. Cross-brand patterns (the 9 analyses) · 6. Autopsies with replication briefs · 7. Paired gap table · 8. Recommended angles · 9. Test sequencing · 10. Work With Us CTA.
 
