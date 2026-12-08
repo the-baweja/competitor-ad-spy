@@ -71,9 +71,11 @@ This is skill 1 of 10 in the **AI Skills for Media Buyers** series by [Baweja Me
 
 ---
 
-## Want Baweja Media to audit your ad account and explore opportunities to work together?
+## Want Baweja Media to work on your ads with you?
 
-[→ Book a strategy call](https://webinar.sannidhyabaweja.com/vsl-lp-ind)
+Every ad account has a story behind its numbers. On a discovery call, you sit with our team and walk them through yours: your ads, your numbers, and the problems you're stuck on right now. They listen, understand where your business is and where you want to take it, and propose the way forward. If it's the right fit, we take it up from there and build it with you.
+
+[Book a Discovery Call →](https://discovery.sannidhyabaweja.com/?ad_source=gh-competitor-ad-spy)
 
 ---
 
